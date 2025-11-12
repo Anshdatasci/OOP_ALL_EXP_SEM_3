@@ -1,0 +1,2 @@
+The is a new line in Newfile.txt
+And this is seconde line inserted in NewFile.txt
