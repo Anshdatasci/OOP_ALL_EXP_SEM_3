@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/puneteam/Desktop/C++.sem-3/Exp-1",
-      "program": "c:/Users/puneteam/Desktop/C++.sem-3/Exp-1/build/Debug/outDebug",
+      "cwd": "c:/Users/puneteam/Desktop/C++.sem-3/Exp-11/Exp-12",
+      "program": "c:/Users/puneteam/Desktop/C++.sem-3/Exp-11/Exp-12/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
